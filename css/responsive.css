@@ -1,0 +1,30 @@
+/* 2xl */
+@media (max-width: 1536px) {
+    
+}
+
+/* xl */
+@media (max-width: 1280px) {
+
+}
+
+/* lg */
+@media (max-width: 1024px) { /*BreakPoint*/
+
+}
+
+/* md */
+@media (max-width: 768px) {  /*BreakPoint*/
+    
+}
+   
+
+/* sm */
+@media (max-width: 640px) { /*BreakPoint*/
+    
+}
+
+/* xs */
+@media (max-width: 475px) { /*BreakPoint*/
+    
+}

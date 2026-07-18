@@ -1,0 +1,67 @@
+#testimonials{
+    padding: 60px 8%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #442F73;
+    gap: 64px;
+    align-items: center;
+}
+
+.testimonials-content{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.testimonials-image{
+    width: 550px;
+    border: 30px solid #914EEC;
+
+    /*Arredondando cada lado*/
+    border-top-left-radius: 100%;
+    border-top-right-radius: 100%;
+    border-bottom-right-radius: 100%;
+    border-bottom-left-radius: 50px;
+    background-color: #914EEC;
+}
+
+.feedback{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color: #914EEC;
+    border-radius: 10px;
+    padding: 12px;
+    width: auto;
+}
+
+.feedback-person{
+    width: 64px;
+}
+
+.feedback-content p{
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.2rem;
+}
+
+.feedback-content-star{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.feedback-content-star p{
+    font-size: 18px;
+    color: #301D5B;
+    font-weight: 600;
+}
+
+.testimonials-text h3{
+    max-width: 500px;
+    text-align: start;
+    line-height: 2.8rem;
+}
+
